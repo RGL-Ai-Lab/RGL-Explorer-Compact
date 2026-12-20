@@ -1,0 +1,1 @@
+Synthetic sine-wave click generated specifically for RGL Explorer; MIT licensed. No sampled third-party sound.

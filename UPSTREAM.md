@@ -1,3 +1,7 @@
+# Full application
+
+See [app/UPSTREAM.md](app/UPSTREAM.md) for the full RGL Explorer 0.1.0 adaptation and licenses. The original patch provenance below is retained.
+
 # Upstream
 
 MacExplorer by Binary Quest / Sazzad Hossain and contributors: https://github.com/binaryquest/MacExplorer

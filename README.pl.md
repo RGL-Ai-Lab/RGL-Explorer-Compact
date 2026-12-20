@@ -1,3 +1,11 @@
+# RGL Explorer — menedżer plików dla macOS
+
+**[Pełna wersja 0.1.0 Preview](app/README.pl.md)** · **[Pobierz DMG Apple Silicon](https://github.com/RGL-Ai-Lab/RGL-Explorer-Compact/raw/refs/heads/main/releases/RGL-Explorer-0.1.0-arm64-preview.dmg)** · [Kod źródłowy](app/) · [SHA-256](releases/SHA256SUMS.txt)
+
+Niezależna adaptacja MacExplorer 0.13.0 (Binary Quest / Sazzad Hossain i współtwórcy), licencja MIT. Kompaktowy widok dysków, krótsze paski zajętości i opcjonalne własne dźwięki nawigacji. Wersja testowa, podpisana ad-hoc, bez notaryzacji Apple. Kompilacja ARM64 na M4 i kontrola DMG zakończone sukcesem; XCTest i pełne testy funkcjonalne nieukończone, Intel niezweryfikowany.
+
+## Pierwotna poprawka (zachowana)
+
 ![RGL Explorer Compact](docs/banner.svg)
 
 # RGL Explorer Compact — poprawka do MacExplorer

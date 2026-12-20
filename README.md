@@ -1,3 +1,23 @@
+![RGL Explorer](docs/rgl-explorer.jpg)
+
+# RGL Explorer — macOS file manager
+
+**0.1.0 Preview · Apple Silicon · MIT · macOS 14+ deployment target**
+
+A full, independently packaged Windows-inspired native file manager based on [MacExplorer 0.13.0](https://github.com/binaryquest/MacExplorer) by Sazzad Hossain / Binary Quest and contributors. RGL adds compact storage cards, short capacity bars, optional synthetic navigation clicks, its own app identity and a new blue icon. Original author credit and MIT license retained.
+
+### Download / Pobierz
+
+**[Download the ARM64 DMG](https://github.com/RGL-Ai-Lab/RGL-Explorer-Compact/raw/refs/heads/main/releases/RGL-Explorer-0.1.0-arm64-preview.dmg)** · [SHA-256](releases/SHA256SUMS.txt) · [Full source](app/) · [Build guide](app/README.md) · [Polski](app/README.pl.md)
+
+This is an experimental independent build, ad-hoc signed and **not notarized by Apple**. macOS may block the downloaded package. Do not disable Gatekeeper globally; local source build is available. Native M4 compilation, DMG mount, integrity and staged app signature verified. XCTest blocked by toolchain; end-to-end file operation qualification, Intel and other macOS releases untested. Test on disposable files first.
+
+Tabs, dual panes, folder tree, favorites, search, Quick Look, file operations, ZIP, local/external and mounted network volumes, and external language packs are inherited from upstream. RGL's independent version uses manual updates and does not include private network mount scripts or settings.
+
+## Original compact patch (preserved)
+
+The initial RGL contribution is still available below, without changing its original scope.
+
 ![RGL Explorer Compact](docs/banner.svg)
 
 # RGL Explorer Compact — MacExplorer contribution
